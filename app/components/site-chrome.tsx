@@ -6,7 +6,7 @@ import { Arrow } from "./ui";
 
 const links = [
   ["Solutions", "/solutions"],
-  ["Who we serve", "#"],
+  ["Who we serve", "/who-we-serve"],
   ["MSP partners", "#"],
   ["About", "#"],
   ["Pricing", "#"],
@@ -163,7 +163,8 @@ export function SiteEffects() {
       if (!a) return;
 
       const href = a.getAttribute("href") ?? "";
-      const isAppRoute = href === "/" || href === "/solutions";
+      const isAppRoute =
+        href === "/" || href === "/solutions" || href === "/who-we-serve";
       const isExistingAnchor =
         href.startsWith("#") && document.getElementById(href.slice(1));
       const isExternalLink = /^(https?:|mailto:|tel:)/i.test(href);
